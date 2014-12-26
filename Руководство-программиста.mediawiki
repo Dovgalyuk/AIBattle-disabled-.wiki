@@ -9,18 +9,16 @@
 
 == Как собрать решение ==
 
-* Установить MSVC2010
-* Открыть projects\SoftwareBattle.sln 
-* Нажать build
-* Исполняемые файлы будут записаны в каталог bin/Release или bin/Debug
+* Установить MSVC2010 (Windows)
+* Установить CMake
+* Создать каталог build на одном уровне с AIBattle
+* Запустить cmake ../AIBattle из каталога build
+* Открыть AIBattle.sln в MSVC (Windows)
+* Нажать build (Windows)
+* Выполнить команду make (Linux)
+* Исполняемые файлы будут записаны в каталог Release или Debug (Windows)
 
-Полная поддержка Linux (и Cygwin) будет в следующей версии:
-
-* Установить Cygwin и компилятор gcc в нем
-* Установить TortoiseSVN для работы с репозиторием
-* Используя TortoiseSVN, сделать checkout исходников в выбранную папку (см. вкладку code)
-
-== Как запустить визуализатор ==
+== Сборка и установка Qt ==
 
 * Скачать исходники Qt 4.8.6 (download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.zip) либо установить уже собранную библиотеку (download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-win-opensource-4.8.6-vs2010.exe)
 * Иметь VS2010 Professional
@@ -30,4 +28,3 @@
 * Скачать утилиту для компиляции jom (http://releases.qt-project.org/jom/jom.zip), установить её в папку Qt 
 * В консоли VS сделать configure библиотек (как минимум, configure -opensource -platform win32-msvc2010, если необходимо, то указывать static/debug-and-release/etc), потом скомпилить с помощью jom (jom\jom.exe -j N, где N - количество ядер процессора) или nmake.
 * Скачать QT Visual Studio Add-in (http://download.qt-project.org/official_releases/vsaddin/qt-vs-addin-1.1.11-opensource.exe), установить, при запуске студии проверяем и исправляем пути.(qt -> qt options -> add)
-* Нажать правой кнопкой на Solution -> Change solution's Qt version
